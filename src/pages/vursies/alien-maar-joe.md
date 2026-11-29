@@ -2,11 +2,11 @@
 layout: ../../layouts/Liedje.astro
 titel: "Allien maar joe"
 herkomst: hertaling
-origineel: Only you
+origineel: "Only you"
 schrijver: "Matthew Perryman Jones"
 melodie: 
 youtube: "wwqCUTGPIDY"
-pdf: "allien-maar-joe.pdf"
+pdf: "alien-maar-joe.pdf"
 datum: 2026-11-07
 ---
 
